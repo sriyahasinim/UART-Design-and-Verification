@@ -1,0 +1,8 @@
+work/
+*.wlf
+transcript
+*.mpf
+*.mti
+*.qdb
+*.qpg
+*.qtl
